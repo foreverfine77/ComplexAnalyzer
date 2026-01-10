@@ -4,8 +4,8 @@
 ![image](https://github.com/user-attachments/assets/85419e9a-bd38-40e9-939b-fa8240753ec5)
 ![image](https://github.com/user-attachments/assets/a89f6106-b09f-45b7-b014-68294f683c36)
 
-## 一起vibe
-💬 来 vibe 一下？
+## 一起vibe coding
+💬 来 vibe(跟着氛围感) 一下？
 如果你也是：
 喜欢做点什么而不是等学完再做
 爱捣鼓代码但没耐心读完 300 页手册
